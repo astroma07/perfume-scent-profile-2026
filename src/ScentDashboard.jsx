@@ -21,6 +21,7 @@ import PairingWheel from "./components/PairingWheel.jsx";
 import CollectionView from "./components/CollectionView.jsx";
 import PurchaseList from "./components/PurchaseList.jsx";
 import FragranceNose from "./components/FragranceNose.jsx";
+import DecantModal from "./components/DecantModal.jsx";
 
 import { supabase } from "./supabaseClient.js";
 import { loadFromSupabase, syncBottles, syncTestedScents, syncWearLog, syncBottleRatings, syncPairings, syncPreferences } from "./dataSync.js";
@@ -39,6 +40,7 @@ export default function ScentDashboard({ session }) {
   const [trendView, setTrendView] = useState("chart");
   const [collectionFilter, setCollectionFilter] = useState(null);
   const [collectionView, setCollectionView] = useState("breakdown");
+  const [decantOpen, setDecantOpen] = useState(false);
   const [statsMenuOpen, setStatsMenuOpen] = useState(false);
 
   /* ─── Persistent state — localStorage only ─── */
@@ -1003,6 +1005,13 @@ export default function ScentDashboard({ session }) {
                     cursor: "pointer",
                   }}>{v.l}</button>
                 ))}
+                {/* Opens over whichever sub-view is showing rather than
+                    becoming a third one: it is consulted, not inhabited. */}
+                <button onClick={() => setDecantOpen(true)} style={{
+                  background: "transparent", border: `1px solid ${PAL.border}`,
+                  borderRadius: 20, padding: "6px 14px", fontFamily: ff.body, fontSize: 11,
+                  color: PAL.muted, cursor: "pointer", display: "flex", alignItems: "center", gap: 6,
+                }}><span style={{ fontSize: 12, letterSpacing: -1 }}>▮▯</span>Decant or Bottle</button>
                 <button onClick={() => setEditing(true)} style={{
                   marginLeft: "auto", background: `${PAL.gold}12`, border: `1px solid ${PAL.gold}33`,
                   borderRadius: 8, padding: "7px 16px", color: PAL.gold, fontFamily: ff.body,
@@ -1010,7 +1019,7 @@ export default function ScentDashboard({ session }) {
                 }}>✎ Edit Collection</button>
               </div>
               {collectionSubTab === "collection" && (
-                <CollectionView bottles={bottles} setBottles={setBottles} bottleRatings={bottleRatings} setBottleRatings={setBottleRatings} noteOverrides={noteOverrides} />
+                <CollectionView bottles={bottles} setBottles={setBottles} bottleRatings={bottleRatings} setBottleRatings={setBottleRatings} noteOverrides={noteOverrides} testedScents={testedScents} />
               )}
               {collectionSubTab === "purchases" && (
                 <PurchaseList bottles={bottles} noteOverrides={noteOverrides} purchaseData={purchaseData} setPurchaseData={setPurchaseData} />
@@ -1020,6 +1029,10 @@ export default function ScentDashboard({ session }) {
         </section>
       </div>
 
+      {decantOpen && (
+        <DecantModal bottles={bottles} testedScents={testedScents} bottleRatings={bottleRatings}
+          noteOverrides={noteOverrides} onClose={() => setDecantOpen(false)} />
+      )}
       {editing && (
         <EditPanel bottles={bottles} setBottles={setBottles} onClose={() => setEditing(false)} onReset={resetAll} noteOverrides={noteOverrides} setNoteOverrides={setNoteOverrides} testedScents={testedScents} setTestedScents={setTestedScents} />
       )}

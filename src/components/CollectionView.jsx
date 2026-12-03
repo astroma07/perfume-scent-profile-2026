@@ -2,11 +2,25 @@ import { useState, useMemo } from "react";
 import { PAL, ff, STATUS_COLORS, STATUSES, TESTER_COLOR } from "../constants.js";
 import { FAMILY_COLORS, FAMILY_ORDER, getNoteFamily } from "../noteCategories.js";
 import { RATING_CATEGORIES, RatingSlider, RatingBadge, SectionTitle, FragranceTags, TagIcons } from "./ui.jsx";
+import { decantVerdict, buildScoreIndex, ownedMedianPpm, VERDICTS } from "../decantLogic.js";
 
-const CollectionView = ({ bottles, setBottles, bottleRatings, setBottleRatings, noteOverrides }) => {
+/* Only wishlist rows carry this. On an owned bottle the format is already
+   printed as "$40 / 10mL" a line below, and a glyph would be a vaguer copy
+   of a number that is right there. On the wishlist there is no size yet and
+   the call is a recommendation, so the chip says something new. */
+const DECANT_TONE = { FULL: PAL.sage || "#7a927a", DECANT: PAL.gold || "#c5a46d", SKIP: PAL.muted };
+
+const CollectionView = ({ bottles, setBottles, bottleRatings, setBottleRatings, noteOverrides, testedScents }) => {
   const [sortBy, setSortBy] = useState("status");
   const [filterStatus, setFilterStatus] = useState(null);
   const [expandedIdx, setExpandedIdx] = useState(null);
+
+  /* Built once per render pass, not once per row. */
+  const decantCtx = useMemo(() => ({
+    idx: buildScoreIndex({ bottleRatings, testedScents }),
+    medPpm: ownedMedianPpm(bottles),
+    overrides: noteOverrides || {},
+  }), [bottles, bottleRatings, testedScents, noteOverrides]);
 
   const sorted = useMemo(() => {
     let list = bottles.map((b, i) => ({ ...b, _idx: i })).filter(b => b.name.trim());
@@ -129,6 +143,17 @@ const CollectionView = ({ bottles, setBottles, bottleRatings, setBottleRatings, 
                     border: `1px solid ${TESTER_COLOR}30`, fontFamily: ff.body, flexShrink: 0,
                   }}>tester</span>
                 )}
+                {b.status === "wishlist" && (() => {
+                  const v = decantVerdict(b, decantCtx);
+                  const tone = DECANT_TONE[v.key] || PAL.muted;
+                  return (
+                    <span title={v.why.join(" · ")} style={{
+                      fontSize: 9, letterSpacing: 1.5, textTransform: "uppercase", padding: "3px 10px",
+                      borderRadius: 12, color: tone, background: `${tone}14`,
+                      border: `1px solid ${tone}30`, fontFamily: ff.body, flexShrink: 0,
+                    }}>{v.glyph} {v.label}</span>
+                  );
+                })()}
                 {/* Cost */}
                 {b.cost > 0 && (
                   <span style={{ fontFamily: ff.display, fontSize: 16, color: PAL.cream }}>

@@ -3,7 +3,7 @@
     "version": "1.0",
     "generated": "2026-09-05",
     "description": "Curated fragrance recommendations from Arielle's scent profile consultations",
-    "updated": "2026-11-02",
+    "updated": "2026-11-15",
     "count": 110,
     "tiers": [
       "essential",
@@ -171,22 +171,22 @@
     },
     {
       "name": "Néroli Outrenoir",
-      "house": "Maison Louis Marie",
-      "notes": "neroli, petitgrain, violet leaf, white musk, cedar",
+      "house": "Guerlain",
+      "notes": "petitgrain, bergamot, neroli, orange blossom, smoked tea, ambrette seed, myrrh, moss",
       "type": "EdP",
-      "tier": "essential",
+      "tier": "strong",
       "categories": [
-        "citrus",
-        "green",
-        "floral"
+        "floral",
+        "resinous",
+        "green"
       ],
       "wishlist": true,
       "season": [
         "spring",
         "summer"
       ],
-      "profileNote": "Clean neroli with petitgrain and violet leaf — avoids orange blossom indole trap. Bright and photorealistic.",
-      "where": "maisonlouismarie.com; Credo Beauty; Nordstrom"
+      "profileNote": "CORRECTED Nov 2026: was wrongly filed under Maison Louis Marie with invented notes. It is Guerlain L'Art & La Matiere (2016, Thierry Wasser & Delphine Jelk). Real notes verified via Parfumo. Community longevity 7.5/10 across 709 votes - the longevity reputation does not hold up. Smoked tea + myrrh + moss make it far less 'clean' than the old phantom entry implied.",
+      "where": "guerlain.com - from $325; 50/100/200ml sizes; boutique refills"
     },
     {
       "name": "Wulong Cha X",

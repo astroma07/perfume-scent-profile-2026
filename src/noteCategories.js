@@ -2,17 +2,17 @@ import { NOTE_TO_FRAGRANCES } from "./noteMap.js";
 
 export const NOTE_FAMILIES = {
   citrus: ["bergamot","lemon","orange","grapefruit","mandarin","lime","yuzu","blood orange","bitter orange","citrus","citrusy","kumquat","tangerine","petitgrain","clementine"],
-  fruity: ["apple","pear","peach","plum","raspberry","blackberry","cherry","fig","mango","coconut","pineapple","blackcurrant","apricot","pomegranate","date","tamarind","quince","passion fruit","lychee","cassis","berry","african marigold","fruity","fruit","grape","melon","banana","strawberry","litchi","lychee nut"],
-  green: ["green notes","green","grass","basil","mint","galbanum","ivy","tomato leaf","green tea","tea","herbs","herbal","herbaceous","violet leaf","mate","thyme","rosemary","sage","clary sage","bamboo","hemp","green pepper","bay leaf","tarragon","artemisia","wormwood","absinthe","black tea","pine","palm leaves","aromatic","lavender","fougere","conifer","eucalyptus","camphor","matcha","hojicha","sencha","gyokuro","oolong tea","white tea","darjeeling tea","hay","sweet grass","dry green notes","oat","wheat","barley","laurel","bay","blue yarrow","yarrow","seagrass","fig leaf","cucumber","linen","nettle","fennel","dill","lemongrass","myrtle leaf","green stems","vine","pu'er tea","puer tea","pu-erh tea"],
+  fruity: ["apple","pear","peach","plum","raspberry","blackberry","cherry","fig","mango","coconut","pineapple","blackcurrant","apricot","pomegranate","date","tamarind","quince","passion fruit","lychee","cassis","berry","african marigold","fruity","fruit","grape","melon","banana","strawberry","litchi","lychee nut","nectarine","nectar","monstera fruit"],
+  green: ["green notes","green","grass","basil","mint","galbanum","ivy","tomato leaf","green tea","tea","herbs","herbal","herbaceous","violet leaf","mate","thyme","rosemary","sage","clary sage","bamboo","hemp","green pepper","bay leaf","tarragon","artemisia","wormwood","absinthe","black tea","pine","palm leaves","aromatic","lavender","fougere","conifer","eucalyptus","camphor","matcha","hojicha","sencha","gyokuro","oolong tea","white tea","darjeeling tea","hay","sweet grass","dry green notes","oat","wheat","barley","laurel","bay","blue yarrow","yarrow","seagrass","fig leaf","cucumber","linen","nettle","fennel","dill","lemongrass","myrtle leaf","green stems","vine","pu'er tea","puer tea","pu-erh tea","agave","monstera leaves","monstera","maguey","nopal","green lime"],
   aquatic: ["sea salt","sea notes","ozone","seaweed","water","rain","marine","driftwood","ambergris","calone","fresh","clean","watery","ozonic","mineral","aldehyde","aldehydic","crisp","cool","cold air","wet air","sea air","mountain air","cold mountain air","salt","iodine","wet slate","slate","cold vapor","snow","glacier","spring water","air","sea spray","steam accord","steam","cotton flower","cold vapour"],
-  floral: ["rose","jasmine","iris","tuberose","violet","magnolia","ylang-ylang","orange blossom","gardenia","lily","orchid","geranium","carnation","peony","freesia","heliotrope","osmanthus","chamomile","honeysuckle","neroli","davana","jasmine sambac","frangipani","mimosa","white floral","lotus","champaca","chrysanthemum","floral","powdery","soft","delicate","ylang ylang","orris","orris root","narcissus","jonquil","lilac","bluebell","mountain bluebell","pollen","cyclamen","lily of the valley","wisteria","carrot seeds","carrot seed","carrot heart","lipstick","jonquille"],
+  floral: ["rose","jasmine","iris","tuberose","violet","magnolia","ylang-ylang","orange blossom","gardenia","lily","orchid","geranium","carnation","peony","freesia","heliotrope","osmanthus","chamomile","honeysuckle","neroli","davana","jasmine sambac","frangipani","mimosa","white floral","lotus","champaca","chrysanthemum","floral","powdery","soft","delicate","ylang ylang","orris","orris root","narcissus","jonquil","lilac","bluebell","mountain bluebell","pollen","cyclamen","lily of the valley","wisteria","carrot seeds","carrot seed","carrot heart","lipstick","jonquille","datura","marigold","cempasuchil","queen of the night","yellow oleander","oleander","bull horn orchid","plumeria"],
   spicy: ["cardamom","pepper","pink pepper","black pepper","cinnamon","saffron","nutmeg","ginger","clove","cumin","coriander","anise","star anise","juniper","oregano","angelica","red pepper","sichuan pepper","spicy","spice","spices","hot","pungent","peppery"],
-  oriental: ["amber","vanilla","tonka","benzoin","labdanum","honey","resins","copal","styrax","balsam","ambrette","musk","cashmeran","iso e super","ambroxan","marshmallow","sweet","warm","creamy","musky","sensual","opulent","rich","velvety","balmy","ambery","beeswax","skin","gum acacia","acacia","opoponax","tolu balsam"],
-  resinous: ["frankincense","myrrh","incense","opopanax","olibanum","elemi","dragon's blood","balsamic","resinous","sacred","cistus","mastic","sacred resin"],
-  woody: ["sandalwood","cedar","cedarwood","vetiver","oud","rosewood","hinoki","guaiac wood","cypress","birch","mahogany","teak","agarwood","amyris","akigalawood","palo santo","woody","wood","oakwood","dry","cryptomeria","lenga beech","beech","bark","resin-streaked bark","cypriol","fir","fir balsam","spruce","larch","white cedar","juniper wood","paper","varnish accord","varnish","old furniture","imbuia wood","imbuia","dry wood","blonde tobacco"],
+  oriental: ["amber","vanilla","tonka","benzoin","labdanum","honey","resins","copal","styrax","balsam","ambrette","musk","cashmeran","iso e super","ambroxan","marshmallow","sweet","warm","creamy","musky","sensual","opulent","rich","velvety","balmy","ambery","beeswax","skin","gum acacia","acacia","opoponax","tolu balsam","skin musk","skin accord"],
+  resinous: ["frankincense","myrrh","incense","opopanax","olibanum","elemi","dragon's blood","balsamic","resinous","sacred","cistus","mastic","sacred resin","copal resin","copal","pine resin","conifer resin"],
+  woody: ["sandalwood","cedar","cedarwood","vetiver","oud","rosewood","hinoki","guaiac wood","cypress","birch","mahogany","teak","agarwood","amyris","akigalawood","palo santo","woody","wood","oakwood","dry","cryptomeria","lenga beech","beech","bark","resin-streaked bark","cypriol","fir","fir balsam","spruce","larch","white cedar","juniper wood","paper","varnish accord","varnish","old furniture","imbuia wood","imbuia","dry wood","blonde tobacco","mesquite wood","mesquite"],
   earthy: ["patchouli","oakmoss","moss","earth","mushroom","soil","truffle","myrtle","helichrysum","immortelle","cave moss","stone","earthy","mossy","damp","loamy","petrichor","dirt","leaf litter","twisted roots","roots","lichen","bearded lichen","humus","desert sand","sand","wet stone","flint","chypre notes","chypre","old house","peat"],
   smoky: ["leather","suede","smoke","tobacco","birch tar","cade","gunpowder","tar","civet","castoreum","cannabis","neon","copper","peat","smoky","smokey","leathery","metallic","animalic","dark","rugged","industrial","lapsang souchong","smoked tea","smouldering wood","ash","charcoal","lava","horse skin","horse","varnish"],
-  gourmand: ["chocolate","coffee","cacao","caramel","almond","praline","sugar","chestnut","whiskey","rum","bourbon","milk","sesame","popcorn","apple brandy","cookie","hazelnut","gourmand","edible","buttery","nutty","roasted","toasted","baked","syrupy","boozy","dessert","scotch whisky","whisky","cognac","merlot","wine","brandy","malt","sugar cane","vanillin","maltol","butter","coumarin","rice"],
+  gourmand: ["chocolate","coffee","cacao","caramel","almond","praline","sugar","chestnut","whiskey","rum","bourbon","milk","sesame","popcorn","apple brandy","cookie","hazelnut","gourmand","edible","buttery","nutty","roasted","toasted","baked","syrupy","boozy","dessert","scotch whisky","whisky","cognac","merlot","wine","brandy","malt","sugar cane","vanillin","maltol","butter","coumarin","rice","custard"],
 };
 
 export const FAMILY_COLORS = {
@@ -31,16 +31,57 @@ export const FAMILY_LABELS = {
 
 export const FAMILY_ORDER = ["floral","oriental","resinous","spicy","smoky","woody","earthy","gourmand","fruity","citrus","green","aquatic"];
 
+/* Fuzzy note matching, on whole words only.
+ *
+ * A plain `includes` is how "tarragon" came out as an animalic — it holds
+ * the letters of "tar". So did "nectarine" and "custard". Matching on word
+ * boundaries instead means "tar" only matches the word tar, while real
+ * compounds ("white cedar" -> cedar, "oolong tea" -> tea) still resolve. */
+const rxCache = new Map();
+function wordRx(key) {
+  let rx = rxCache.get(key);
+  if (!rx) {
+    rx = new RegExp(`(^|[^a-z0-9])${key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`, "i");
+    rxCache.set(key, rx);
+  }
+  return rx;
+}
+function looseMatch(note, key) {
+  if (note === key) return true;
+  /* Forward: the note contains the key as a word — "white cedar" -> cedar. */
+  if (wordRx(key).test(note)) return true;
+  /* Reverse, but only as a prefix: a bare "oolong" may take "oolong tea",
+     while a bare "skin" must NOT take "horse skin" and come back animalic.
+     A qualifier in front changes what a material is; one behind it usually
+     doesn't. */
+  return key.startsWith(note + " ");
+}
+
+const familyCache = new Map();
+
 export function getNoteFamily(note, overrides) {
-  const nl = note.toLowerCase().trim();
+  const nl = (note || "").toLowerCase().trim();
+  if (!nl) return "oriental";
   if (overrides && overrides[nl]) return overrides[nl];
+  if (familyCache.has(nl)) return familyCache.get(nl);
+
+  let found = null;
   for (const [family, notes] of Object.entries(NOTE_FAMILIES)) {
-    if (notes.includes(nl)) return family;
+    if (notes.includes(nl)) { found = family; break; }
   }
-  for (const [family, notes] of Object.entries(NOTE_FAMILIES)) {
-    if (notes.some(n => nl.includes(n) || n.includes(nl))) return family;
+  if (!found) {
+    /* Longest key first, so the most specific phrase wins rather than
+       whichever family happens to be declared earliest. */
+    let bestLen = 0;
+    for (const [family, notes] of Object.entries(NOTE_FAMILIES)) {
+      for (const n of notes) {
+        if (n.length > bestLen && looseMatch(nl, n)) { found = family; bestLen = n.length; }
+      }
+    }
   }
-  return "oriental";
+  if (!found) found = "oriental";
+  familyCache.set(nl, found);
+  return found;
 }
 
 export const isValidBottle = (b) => b.name && b.name.trim() && b.name.trim().toLowerCase() !== "new fragrance";
@@ -357,24 +398,24 @@ const REGISTER_SCALE = {
        "aldehydes", "white musk", "air", "water","habanolide","galaxolide","cosmone","steam accord"],
   85: ["yuzu", "bergamot", "citrus", "lemon", "grapefruit", "lime", "petitgrain", "neroli", "mint",
        "violet leaf", "green stems", "galbanum", "seagrass", "tomato leaf", "fig leaf", "matcha",
-       "oolong tea", "green tea", "mate", "green", "cucumber", "bamboo","cotton flower","cotton"],
+       "oolong tea", "green tea", "mate", "green", "cucumber", "bamboo","cotton flower","cotton","monstera leaves"],
   72: ["iris", "orris", "tea", "darjeeling tea", "black tea", "white tea", "chamomile", "pollen",
        "lilac", "rhubarb", "ginger flower", "ginger", "basil", "thyme", "rosemary", "clary sage",
        "sage", "artemisia", "myrtle", "juniper", "cypress", "hemlock", "pine", "conifers", "fig",
-       "narcissus", "geranium", "lavender", "anise", "coriander", "wheat", "barley", "hay", "linen","paper","papyrus"],
+       "narcissus", "geranium", "lavender", "anise", "coriander", "wheat", "barley", "hay", "linen","paper","papyrus","agave","maguey","nopal","marigold","cempasuchil"],
   60: ["cedar", "cedarwood", "rosewood", "cypriol", "musk", "ambrette", "floral", "white floral",
        "gardenia", "jasmine", "jasmine sambac", "orange blossom", "tuberose", "orchid", "violet",
        "rose", "peony", "magnolia", "mimosa", "heliotrope", "pink pepper", "cardamom", "sesame",
        "coconut", "plum", "raspberry", "pear", "apple", "peach", "pineapple", "blackcurrant",
-       "cassis", "fruity", "angelica", "almond", "milk", "rice","carrot seeds","carrot seed","carrot heart","lipstick","jonquille"],
+       "cassis", "fruity", "angelica", "almond", "milk", "rice","carrot seeds","carrot seed","carrot heart","lipstick","jonquille","nectarine","skin","skin musk","skin accord","datura","queen of the night","yellow oleander","oleander","bull horn orchid","plumeria","monstera fruit"],
   50: ["sandalwood", "vetiver", "guaiac wood", "guaiac", "akigalawood", "woods", "wood", "spice",
        "saffron", "vanilla", "tonka", "benzoin", "amber", "ambergris", "ambroxan", "cashmeran",
        "moss", "oakmoss", "chestnut", "fir balsam", "suede", "nutmeg", "black pepper", "pepper",
        "honey", "beeswax", "caramel", "praline", "whiskey", "buchu","chypre notes","chypre"],
   40: ["incense", "resin", "resins", "labdanum", "opoponax", "styrax", "elemi", "copal",
        "cinnamon", "clove", "cumin", "oregano", "coffee", "cocoa", "chocolate", "cognac",
-       "rum", "merlot", "wine", "immortelle", "mastic","sugar cane","vanillin","maltol","butter","coumarin","pu'er tea","puer tea","pu-erh tea"],
-  48: ["frankincense", "olibanum", "myrrh"],
+       "rum", "merlot", "wine", "immortelle", "mastic","sugar cane","vanillin","maltol","butter","coumarin","pu'er tea","puer tea","pu-erh tea","custard"],
+  48: ["frankincense", "olibanum", "myrrh","copal resin","copal"],
   28: ["smoked tea", "lapsang souchong", "hinoki", "mushroom", "truffle", "humus","varnish accord","varnish","old furniture","old house","imbuia wood","imbuia"],
   20: ["tobacco", "pipe tobacco", "leather", "green leather", "cade", "birch",
        "patchouli", "raw patchouli", "earth", "earthy", "damp earth", "soil", "smoke", "smoky",
@@ -399,15 +440,24 @@ const FAMILY_REGISTER = {
   woody: 54, earthy: 24, oriental: 46, resinous: 42, smoky: 16, gourmand: 46,
 };
 
+const registerCache = new Map();
+
 export function noteRegister(note, overrides) {
   const nl = (note || "").toLowerCase().trim();
   if (!nl) return null;
   if (NOTE_REGISTER[nl] !== undefined) return NOTE_REGISTER[nl];
-  /* Partial match before falling back — "smoked vanilla", "white cedar". */
+  if (registerCache.has(nl)) return registerCache.get(nl);
+
+  /* Whole-word partial match — "smoked vanilla", "white cedar" — but never
+     the fragment match that scored tarragon as birch tar. Keys are already
+     sorted longest-first, so the most specific phrase wins. */
+  let out = null;
   for (const key of REGISTER_KEYS) {
-    if (nl.includes(key) || key.includes(nl)) return NOTE_REGISTER[key];
+    if (looseMatch(nl, key)) { out = NOTE_REGISTER[key]; break; }
   }
-  return FAMILY_REGISTER[getNoteFamily(nl, overrides)] ?? 50;
+  if (out === null) out = FAMILY_REGISTER[getNoteFamily(nl, overrides)] ?? 50;
+  registerCache.set(nl, out);
+  return out;
 }
 
 /* "Mid", not "Balanced" — the gap verdict already uses Balanced for a
